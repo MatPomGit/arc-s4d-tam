@@ -440,4 +440,4 @@ These rules are scientific-integrity constraints, not only software checks.
 
 The development vertical slice is complete only when all eight pipeline stages are marked `completed`, all frozen sequences have validated ORB-SLAM3 artifacts, baseline evidence has been emitted, and the common evaluator has completed.
 
-This still does not unlock confirmatory publication claims. The multi-dataset external comparison, H1-H7 ablations and field/field-analog validation remain separate gates defined in `manuscript/PUBLICATION_PATH.md`.
+This still does not unlock confirmatory publication claims. The multi-dataset external comparison, H1-H7 ablations and field/field-analog validation remain separate gates defined in `manuscripts/MSC-S4D-P01/PUBLICATION_PATH.md`.

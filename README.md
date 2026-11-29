@@ -13,14 +13,14 @@ The repository is designed to support publication-grade comparison of S4D-TAM wi
 
 ## Manuscript
 
-The canonical publication source is now the modular LaTeX manuscript in [`manuscript/`](manuscript/). The primary target is the **Journal of Field Robotics (Wiley)** as a full Regular Article, contingent on completion of confirmatory benchmark experiments and representative field or field-analog validation.
+The canonical publication source is now the modular LaTeX manuscript in [`manuscripts/MSC-S4D-P01/`](manuscripts/MSC-S4D-P01/). The primary target is the **Journal of Field Robotics (Wiley)** as a full Regular Article, contingent on completion of confirmatory benchmark experiments and representative field or field-analog validation.
 
-- [`manuscript/main.tex`](manuscript/main.tex) is the root LaTeX source;
-- [`manuscript/sections/`](manuscript/sections/) contains one `.tex` file per manuscript section;
-- [`manuscript/PUBLICATION_PATH.md`](manuscript/PUBLICATION_PATH.md) defines the journal choice, validation gates and publication route;
-- [`manuscript/SUBMISSION_CHECKLIST.md`](manuscript/SUBMISSION_CHECKLIST.md) defines the final submission readiness criteria.
+- [`manuscripts/MSC-S4D-P01/main.tex`](manuscripts/MSC-S4D-P01/main.tex) is the root LaTeX source;
+- [`manuscripts/MSC-S4D-P01/sections/`](manuscripts/MSC-S4D-P01/sections/) contains one `.tex` file per manuscript section;
+- [`manuscripts/MSC-S4D-P01/PUBLICATION_PATH.md`](manuscripts/MSC-S4D-P01/PUBLICATION_PATH.md) defines the journal choice, validation gates and publication route;
+- [`manuscripts/MSC-S4D-P01/SUBMISSION_CHECKLIST.md`](manuscripts/MSC-S4D-P01/SUBMISSION_CHECKLIST.md) defines the final submission readiness criteria.
 
-The older PDF, DOCX, XML and LaTeX material in `paper/` is retained as historical working material. New publication-facing edits should be made in `manuscript/`.
+The older PDF, DOCX, XML and LaTeX material in `paper/` is retained as historical working material. New publication-facing edits should be made in `manuscripts/MSC-S4D-P01/`.
 
 The manuscript distinguishes two evaluation levels: external complete-system comparison of S4D-TAM with ORB-SLAM3, VINS-Mono, FAST-LIO2 and LIO-SAM, and internal mechanism analysis using the full model versus the preregistered H1-H7 single-component ablations.
 
@@ -131,7 +131,7 @@ Scientific experiments should use version-controlled configurations, immutable s
 ```text
 configs/                  experiment, dataset, readiness and algorithm configuration
 docs/                     Zensical documentation and validation protocols
-manuscript/               canonical modular LaTeX article and publication path
+manuscripts/MSC-S4D-P01/               canonical modular LaTeX article and publication path
 paper/                    historical PDF, DOCX, XML and earlier LaTeX drafts
 research/                 claim/evidence registries, risks, deviations and decisions
 src/s4dtam_benchmark/     benchmark core, algorithms, adapters and reporting

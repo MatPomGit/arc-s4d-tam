@@ -31,11 +31,11 @@ jobs:
             texlive-science
 
       - name: Build manuscript
-        working-directory: manuscript
+        working-directory: manuscripts/MSC-S4D-P01
         run: latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
 
       - name: Check unresolved references
-        working-directory: manuscript
+        working-directory: manuscripts/MSC-S4D-P01
         run: |
           if grep -E "(LaTeX Warning:.*undefined|Citation .* undefined|There were undefined references)" main.log; then
             echo "Unresolved LaTeX references or citations detected."
@@ -47,5 +47,5 @@ jobs:
         with:
           retention-days: 1
           name: s4d-tam-manuscript
-          path: manuscript/main.pdf
+          path: manuscripts/MSC-S4D-P01/main.pdf
           if-no-files-found: error

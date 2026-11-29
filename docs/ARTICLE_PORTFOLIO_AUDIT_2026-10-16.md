@@ -6,7 +6,7 @@
 P01, warianty H1–H7
 
 ## Stan udokumentowany
-Kod benchmarku i implementacja referencyjna nie są docelowym wytrenowanym transformatorem. Smoke syntetyczny nie stanowi wyników porównawczych. Manuskrypt w manuscript/; paper/ jest archiwalne.
+Kod benchmarku i implementacja referencyjna nie są docelowym wytrenowanym transformatorem. Smoke syntetyczny nie stanowi wyników porównawczych. Manuskrypt w manuscripts/MSC-S4D-P01/; paper/ jest archiwalne.
 
 ## Pozostałe bramki
 Zamrożenie rzeczywistych danych, replikacja baseline ORB-SLAM3/VINS-Mono/FAST-LIO2/LIO-SAM, trening full i H1–H7, potwierdzające benchmarki, SIL/HIL. Brak zgody na lot z samego CI.
