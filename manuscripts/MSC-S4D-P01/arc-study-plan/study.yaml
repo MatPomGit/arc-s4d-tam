@@ -1,0 +1,72 @@
+# Summary of public source MatPomGit/arc-s4d-tam@1d73cfa958d625602821bb7aea83850a790342ba, manuscript/sections/06_hypotheses.tex and 07_experimental_validation.tex.
+# Multiple primary endpoints remain explicit in analysis.methods; schema permits only one primary.
+# Sample size 80 refers to planned offline sequence-level cohort, not completed sample.
+{
+  "schema_version": 1,
+  "paper_id": "MSC-S4D-P01",
+  "study_type": "methods",
+  "research_question": "Czy trwała semantyczna pamięć tokenów 4D zwiększa odporność nawigacji UAV przy degradacji GNSS i ogranicza koszt obliczeń?",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "Semantyka zwiększa skuteczność misji z obiektami dynamicznymi.",
+      "status": "proposed"
+    },
+    {
+      "id": "H2",
+      "statement": "Stan czasowy poprawia IoU prognozy zajętości po 1 s.",
+      "status": "proposed"
+    },
+    {
+      "id": "H3",
+      "statement": "Kalibrowana niepewność zmniejsza liczbę kolizji na kilometr.",
+      "status": "proposed"
+    },
+    {
+      "id": "H4",
+      "statement": "Topologia poprawia skuteczność misji.",
+      "status": "proposed"
+    },
+    {
+      "id": "H5",
+      "statement": "Mapa referencyjna zmniejsza ATE RMSE.",
+      "status": "proposed"
+    },
+    {
+      "id": "H6",
+      "statement": "Predykcja ryzyka zmniejsza liczbę kolizji na kilometr.",
+      "status": "proposed"
+    },
+    {
+      "id": "H7",
+      "statement": "Zarządzanie cyklem tokenów zmniejsza p95 latencji przy niegorszej skuteczności misji (margines 2 pp).",
+      "status": "proposed"
+    }
+  ],
+  "design": {
+    "type": "Dwa odrębne poziomy porównania: pełny system względem ORB-SLAM3, VINS-Mono, FAST-LIO2 i LIO-SAM; pełny model względem siedmiu pojedynczych ablacji. Plan offline 20 sekwencji na zbiór, 4 zbiory, 80 sparowanych jednostek; dodatkowe scenariusze SIL/HIL i misje terenowe warunkowe wobec bezpieczeństwa.",
+    "unit_of_analysis": "Sekwencja lub misja, nie ramka",
+    "population": "TartanAir, Blackbird, MARSIM, AeroVerse; dokładne kohorty według kanonicznego protokołu",
+    "sample_size": 80
+  },
+  "outcomes": {
+    "primary": null,
+    "secondary": []
+  },
+  "analysis": {
+    "methods": [
+      "H1/H4: skuteczność misji: Pierwotna dla H1 i H4; także składnik non-inferiority H7.",
+      "H2: IoU prognozy zajętości: Pierwotna dla H2 w horyzoncie 1 s.",
+      "H3/H6: kolizje: Pierwotna dla H3 i H6.",
+      "H5: ATE RMSE: Pierwotna dla H5 po dopasowaniu SE(3), bez skalowania.",
+      "H7: p95 latencji: Współwarunek potwierdzenia H7 z niegorszą skutecznością misji.",
+      "Sparowane różnice średnich, 95% PU BCa, 10000 resampli; binarna skuteczność na poziomie scenariusza; GLM Poissona lub ujemny dwumian z offsetem log dystansu.",
+      "Rodzina siedmiu decyzji, Holm przy FWER 0,05; H1-H6 wyższość, H7 jednocześnie wyższość latencji i non-inferiority skuteczności."
+    ],
+    "validation": "Rozdział na poziomie środowisk/lotów, trening wyłącznie na treningu, kalibracja na osobnym zbiorze, test po zamrożeniu. Dokładne SHA źródeł, kalibracja, licencje i manifesty; brak ground truth oznacza niedostępność metryki. Źródło opisuje prerejestrację, której niezależnie nie zweryfikowano. Nie deklaruje wykonanej walidacji lotniczej."
+  },
+  "evidence": {
+    "empirical_results": "not_available",
+    "protocol_frozen": false
+  }
+}
