@@ -41,7 +41,7 @@ jobs:
 
       - name: Check Python syntax
         run: |
-          test -s docs/operations/runbook.md
+          test -s docs/runbook.md
           python -m compileall -q src tests
 
       - name: Run unit tests

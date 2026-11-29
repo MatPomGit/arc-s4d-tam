@@ -46,4 +46,4 @@ Use clear, accurate Polish with sentence-case headings in user-facing text; do n
 The [retained long-form policy](docs/development/agent-policy-details.md) remains binding for all relevant tasks. Do not suppress its scientific or operational gates merely because this summary is shorter.
 
 ## Runbook (obowiązkowy)
-Utrzymuj [runbook](docs/operations/runbook.md) jako kanoniczną instrukcję operacyjną. Aktualizuj go w tym samym PR co zmiana poleceń, środowiska lub procedur awaryjnych; nie usuwaj ani nie duplikuj.
+Utrzymuj [runbook](docs/runbook.md) jako kanoniczną instrukcję operacyjną. Aktualizuj go w tym samym PR co zmiana poleceń, środowiska lub procedur awaryjnych; nie usuwaj ani nie duplikuj.

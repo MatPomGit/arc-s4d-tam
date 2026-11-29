@@ -1,7 +1,7 @@
 # Runbook msc-s4d-tam
 
 ## Przygotowanie
-Sprawdź `git rev-parse HEAD`, `git status --short`, [AGENTS.md](../../AGENTS.md), uprawnienia i dostępne zasoby. Używaj izolowanego środowiska; wersje zależności zgodnie z [CI](../../.github/workflows/ci.yml). Nie uruchamiaj niezaufanych PR na stałym runnerze.
+Sprawdź `git rev-parse HEAD`, `git status --short`, [AGENTS.md](../AGENTS.md), uprawnienia i dostępne zasoby. Używaj izolowanego środowiska; wersje zależności zgodnie z [CI](../.github/workflows/ci.yml). Nie uruchamiaj niezaufanych PR na stałym runnerze.
 
 ## Weryfikacja i uruchomienie
 ```bash
