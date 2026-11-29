@@ -1,0 +1,51 @@
+# Local prospective summary of main.tex and novelty matrix, source 753819cea967985c765ce66849d87cd8d737e194.
+# External canonical protocol, conditional freezes and approvals remain authoritative; local summary is not frozen.
+# Null = not safely extracted; no numerical assumptions were added.
+{
+  "schema_version": 1,
+  "paper_id": "MSC-S4D-P02",
+  "study_type": "methods",
+  "research_question": "Localization confidence may become unreliable when satellite positioning degrades and previously unseen scenes alter the uncertainty structure. Can shift-aware calibration maintain nominal out-of-sample localization-error coverage under degraded GNSS and changed scene conditions?",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "Source-domain localization-error bounds under-cover true error more often under unseen GNSS degradation and environmental shift than under matched development conditions.",
+      "status": "proposed"
+    },
+    {
+      "id": "H2",
+      "statement": "A frozen shift-aware calibration method improves worst-stratum held-out coverage relative to global calibration without using reference labels from the evaluation environment.",
+      "status": "proposed"
+    },
+    {
+      "id": "H3",
+      "statement": "At the same acceptable empirical coverage, the shift-aware method produces narrower error bounds than a conservative fixed worst-case radius.",
+      "status": "proposed"
+    }
+  ],
+  "design": {
+    "type": "Use versioned localization estimates and independently referenced UAV trajectories from separate domains and GNSS-degradation strata; freeze the uncertainty estimator before held-out calibration assessment.",
+    "unit_of_analysis": "One independent flight or simulated trajectory sequence; frame residuals within a sequence are serially dependent.",
+    "population": null,
+    "sample_size": null
+  },
+  "outcomes": {
+    "primary": {
+      "name": "Worst GNSS-degradation stratum deficit from nominal held-out coverage of UAV localization error bounds under independently measured reference trajectories.",
+      "unit": null,
+      "definition": "Worst GNSS-degradation stratum deficit from nominal held-out coverage of UAV localization error bounds under independently measured reference trajectories."
+    },
+    "secondary": []
+  },
+  "analysis": {
+    "methods": [
+      "Use sequence-bootstrap confidence intervals for empirical coverage and width. Stratify by environment and GNSS regime, freeze calibration thresholds before external tests and preserve failures in unsupported strata. When human participants or independent trajectories are needed, their number must follow a documented power simulation or precision calculation after a feasible pilot. Report uncertainty, negative results and sensitivity to failure strata. Thresholds, model configurations and exclusion criteria must be frozen before final testing.",
+      "Worst GNSS-degradation stratum deficit from nominal held-out coverage of UAV localization error bounds under independently measured reference trajectories. No generalization without external environment and truth; distinguish this transfer estimand from S4D-P01 calibration ablations. H1 is the primary scientific hypothesis unless the source protocol states a different frozen confirmatory contrast. H2 and H3 are supporting or exploratory until a prospective multiplicity strategy (e.g., Holm adjustment) is selected. Any sample size, quality boundary, non-inferiority margin, effect threshold or confidence limit not grounded in existing evidence is explicitly pending approval before confirmatory evaluation."
+    ],
+    "validation": "No generalization without external environment and truth; distinguish this transfer estimand from S4D-P01 calibration ablations. Requires source-verified independent reference data and a novel cross-environment estimand. Hardware flight validation requires separate aviation authorization; simulation alone is not flight assurance. Each study phase will preserve source SHA or release, configuration, labels, independent oracle, random seeds, raw event timing, and an auditable trace from inputs to computed figures. Simulated evidence is distinct from measured hardware outcomes. Participant studies require prior ethical review and consent."
+  },
+  "evidence": {
+    "empirical_results": "not_available",
+    "protocol_frozen": false
+  }
+}
