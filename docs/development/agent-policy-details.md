@@ -48,7 +48,7 @@ of Unmanned Aerial Vehicles in GNSS-Degraded Environments**.
   implementation, metrics, statistics, reporting and provenance.
 - `configs/`: algorithms, datasets, experiments and research execution gates.
 - `tests/`: numerical, contract and regression verification.
-- `manuscript/`: canonical modular LaTeX article.
+- `manuscripts/MSC-S4D-P01/`: canonical modular LaTeX article.
 - `paper/`: historical material, not the current publication source.
 - `docs/` and `mkdocs.yml`: documentation sources and site configuration.
 - `tools/`: research-support and release utilities.
@@ -59,8 +59,8 @@ The executable S4DTAMReference is not the final trained hierarchical transformer
 Synthetic smoke results validate software execution, not scientific superiority
 or flight safety. Dataset conversion, baseline reproduction, trained artifacts
 and confirmatory evidence require separate verification. Publication targets and
-submission gates are defined in `manuscript/PUBLICATION_PATH.md` and
-`manuscript/SUBMISSION_CHECKLIST.md`.
+submission gates are defined in `manuscripts/MSC-S4D-P01/PUBLICATION_PATH.md` and
+`manuscripts/MSC-S4D-P01/SUBMISSION_CHECKLIST.md`.
 
 ## 2. Golden rules
 
@@ -88,8 +88,8 @@ Every agent must follow these rules:
 
 ## 3. Repository sources of truth
 
-- Manuscript: `manuscript/main.tex`, `manuscript/sections/`,
-  `manuscript/references.bib`. Do not edit historical `paper/` drafts as the
+- Manuscript: `manuscripts/MSC-S4D-P01/main.tex`, `manuscripts/MSC-S4D-P01/sections/`,
+  `manuscripts/MSC-S4D-P01/references.bib`. Do not edit historical `paper/` drafts as the
   canonical article or assume the root bibliography is authoritative.
 - Implemented behavior: `src/s4dtam_benchmark/`, `tests/`, `configs/`,
   `pyproject.toml`.
@@ -369,7 +369,7 @@ The smoke benchmark is synthetic. Use the documented readiness/freeze
 validators for real studies; rejection of an incomplete template is expected.
 
 For documentation changes, install requirements-docs.txt and run
-`mkdocs build --strict`. For manuscript changes, from manuscript/:
+`mkdocs build --strict`. For manuscript changes, from manuscripts/MSC-S4D-P01/:
 
 ```bash
 latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
@@ -415,7 +415,7 @@ discipline as software. Required: keep terminology consistent across
 sections; keep notation consistent with the current mathematical documentation; use
 existing macros; keep equations dimensionally/conceptually consistent; verify
 all `\input` paths; keep `\begin{...}`/`\end{...}` balanced; verify citation
-keys exist in `manuscript/references.bib`; do not add unsupported citations; avoid
+keys exist in `manuscripts/MSC-S4D-P01/references.bib`; do not add unsupported citations; avoid
 duplicating the same argument across Introduction, Discussion, and
 Limitations; state uncertainty explicitly; distinguish theoretical proposal
 from empirical result.

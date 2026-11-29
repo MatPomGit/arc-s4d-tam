@@ -16,7 +16,7 @@ The journal is a strong fit because S4D-TAM addresses sensing, world modelling, 
 - `PUBLICATION_PATH.md` — publication strategy and decision gates;
 - `SUBMISSION_CHECKLIST.md` — final readiness checklist.
 
-The previous sources in `paper/latex/` remain as historical working material. New publication-facing edits should be made in `manuscript/`.
+The previous sources in `paper/latex/` remain as historical working material. New publication-facing edits should be made in `manuscripts/MSC-S4D-P01/`.
 
 ## Build
 

@@ -1,0 +1,51 @@
+# Local prospective summary of main.tex and novelty matrix, source 753819cea967985c765ce66849d87cd8d737e194.
+# External canonical protocol, conditional freezes and approvals remain authoritative; local summary is not frozen.
+# Null = not safely extracted; no numerical assumptions were added.
+{
+  "schema_version": 1,
+  "paper_id": "MSC-S4D-P03",
+  "study_type": "methods",
+  "research_question": "The retention and expiry policy of a tokenized world model may affect navigation utility when semantic observations and positioning fail simultaneously. Does an explicit quality-aware semantic-token lifecycle preserve predictive occupancy accuracy under joint sensor failure and GNSS degradation better than fixed-memory policies at equal memory budgets?",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "Quality-aware token decay and invalidation reduce the loss of future occupancy-forecast accuracy under joint sensor and GNSS failures compared with fixed-time and FIFO retention at equal capacity.",
+      "status": "proposed"
+    },
+    {
+      "id": "H2",
+      "statement": "After sensors recover, explicit contradiction resolution and token refresh restore occupancy-prediction accuracy faster than fixed-memory retention.",
+      "status": "proposed"
+    },
+    {
+      "id": "H3",
+      "statement": "The new lifecycle produces a favorable vision-by-GNSS degradation interaction on the additive per-sequence occupancy-score scale, using the contrast joint minus vision-only minus GNSS-only plus undegraded.",
+      "status": "proposed"
+    }
+  ],
+  "design": {
+    "type": "Replay identical flight or simulation sequences with synchronized camera dropout, corrupted semantics and GNSS degradation; compare token eviction, quality decay and reintegration policies.",
+    "unit_of_analysis": "One independently held-out flight/scene sequence with nested prediction windows, not individual forecast pixels or tokens.",
+    "population": null,
+    "sample_size": null
+  },
+  "outcomes": {
+    "primary": {
+      "name": "Paired per-sequence change in predictive occupancy score under joint GNSS/vision degradation at fixed token-memory and compute budgets.",
+      "unit": null,
+      "definition": "Paired per-sequence change in predictive occupancy score under joint GNSS/vision degradation at fixed token-memory and compute budgets."
+    },
+    "secondary": []
+  },
+  "analysis": {
+    "methods": [
+      "Pre-register sequence-level paired contrasts and a factorial interaction test for combined degradation. Report grouped uncertainty intervals across independent environments and treat repeated frames as clustered. When human participants or independent trajectories are needed, their number must follow a documented power simulation or precision calculation after a feasible pilot. Report uncertainty, negative results and sensitivity to failure strata. Thresholds, model configurations and exclusion criteria must be frozen before final testing.",
+      "Paired per-sequence change in predictive occupancy score under joint GNSS/vision degradation at fixed token-memory and compute budgets. Define H3 as an additive-scale interaction contrast: change in joint degradation minus vision-only change minus GNSS-only change plus undegraded change, all in the same occupancy-score units. H1 is the primary scientific hypothesis unless the source protocol states a different frozen confirmatory contrast. H2 and H3 are supporting or exploratory until a prospective multiplicity strategy (e.g., Holm adjustment) is selected. Any sample size, quality boundary, non-inferiority margin, effect threshold or confidence limit not grounded in existing evidence is explicitly pending approval before confirmatory evaluation."
+    ],
+    "validation": "Define H3 as an additive-scale interaction contrast: change in joint degradation minus vision-only change minus GNSS-only change plus undegraded change, all in the same occupancy-score units. Remain IDEA\\_HOLD until an independently novel lifecycle policy and actual occupancy truth exist; if overlap with S4D-P01 persists, retain this as a supplemental P01 stress test. Each study phase will preserve source SHA or release, configuration, labels, independent oracle, random seeds, raw event timing, and an auditable trace from inputs to computed figures. Simulated evidence is distinct from measured hardware outcomes. Participant studies require prior ethical review and consent."
+  },
+  "evidence": {
+    "empirical_results": "not_available",
+    "protocol_frozen": false
+  }
+}
