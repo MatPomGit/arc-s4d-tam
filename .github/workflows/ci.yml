@@ -40,7 +40,9 @@ jobs:
         run: python -m pip install -e ".[dev]"
 
       - name: Check Python syntax
-        run: python -m compileall -q src tests
+        run: |
+          test -s docs/runbook.md
+          python -m compileall -q src tests
 
       - name: Run unit tests
         run: python -m pytest --cov=s4dtam_benchmark --cov-report=term-missing

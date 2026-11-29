@@ -89,6 +89,10 @@ markdown_extensions:
   - pymdownx.caret
   - pymdownx.keys
 
+# Keep internal operational instructions out of the generated site.
+exclude_docs: |
+  /runbook.md
+
 nav:
   - Home: index.md
   - Getting started: getting-started.md

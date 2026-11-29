@@ -44,3 +44,6 @@ DoD: accepted result, complete evidence, updated Issues and project documentatio
 Use clear, accurate Polish with sentence-case headings in user-facing text; do not introduce U+2013 or U+2014 except unchanged quotations, source data and identifiers. See [glossary](docs/terminology_glossary.md). For manuscripts read [full publication rules](docs/development/agent-policy-details.md#11-latex-and-manuscript-editing) and publisher-specific requirements. For student materials, use precise non-patronizing tasks and, for knowledge tests, four credible options with one validated key kept apart from students.
 
 The [retained long-form policy](docs/development/agent-policy-details.md) remains binding for all relevant tasks. Do not suppress its scientific or operational gates merely because this summary is shorter.
+
+## Runbook (obowiązkowy)
+Utrzymuj [runbook](docs/runbook.md) jako kanoniczną instrukcję operacyjną. Aktualizuj go w tym samym PR co zmiana poleceń, środowiska lub procedur awaryjnych; nie usuwaj ani nie duplikuj.
